@@ -1,0 +1,136 @@
+/* Tambahkan di baris paling bawah index.css */
+:root {
+  /* Latar belakang utama (Body) kita buat biru slate gelap agar tidak tabrakan */
+  --theme-bg: #1e293b; 
+  --theme-yellow: #e4fa3c; 
+  --theme-text: #ffffff;
+}
+
+.user-layout {
+  background-color: var(--theme-bg);
+  min-height: 100vh;
+  color: var(--theme-text);
+  font-family: 'Inter', sans-serif;
+}
+
+.btn-theme {
+  background-color: var(--theme-yellow) !important;
+  color: #1a1a1a !important;
+  font-weight: bold !important;
+  border-radius: 8px !important;
+  padding: 10px 24px !important;
+  border: none !important;
+  transition: transform 0.2s !important;
+}
+
+.btn-theme:hover {
+  transform: scale(1.05);
+}
+
+.hero-section {
+  padding-top: 120px;
+  padding-bottom: 80px;
+}
+
+.glass-nav {
+  /* Warna di bawah ini diambil persis dari warna dominan logomu dengan efek transparan 95% */
+  background: rgba(1, 58, 84, 0.95) !important; 
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+/* --- Tambahan untuk Landing Page User --- */
+.section-padding {
+  padding: 100px 0;
+}
+
+.bg-white-section {
+  background-color: #ffffff;
+  color: #1a1a1a;
+}
+
+.service-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 30px;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--theme-yellow);
+}
+
+.icon-box {
+  width: 50px;
+  height: 50px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: var(--theme-yellow);
+}
+
+/* Custom Accordion untuk FAQ */
+.custom-accordion .accordion-item {
+  border: none;
+  border-bottom: 1px solid #dee2e6;
+  border-radius: 0;
+  margin-bottom: 10px;
+}
+.custom-accordion .accordion-button {
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 20px 0;
+  background-color: transparent;
+  color: #1a1a1a;
+  box-shadow: none !important;
+}
+.custom-accordion .accordion-button:not(.collapsed) {
+  color: var(--theme-bg);
+  background-color: transparent;
+}
+.custom-accordion .accordion-body {
+  padding: 0 0 20px 0;
+  color: #6c757d;
+}
+
+.testimonial-card {
+  border: 1px solid #eaeaea;
+  border-radius: 16px;
+  padding: 30px;
+}
+body {
+  background-color: #f4f7f6;
+  font-family: 'Inter', sans-serif;
+}
+.sidebar {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0d47a1 0%, #1976d2 100%);
+  color: white;
+}
+.sidebar .nav-link {
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 0.5rem;
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+.sidebar .nav-link:hover, .sidebar .nav-link.active {
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+.card-stat {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.04);
+  transition: transform 0.2s;
+}
+.card-stat:hover {
+  transform: translateY(-5px);
+}
